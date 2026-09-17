@@ -5,6 +5,7 @@ This guide assumes you know **nothing** about networking. It starts with the pur
 
 ---
 
+
 # PART 0 — What is NetPractice and what do you actually have to do?
 
 NetPractice is a puzzle game about networking. You open a web page that shows a **diagram of a small network** (computers, routers, switches connected by cables). The network is **broken** on purpose. Some fields in the diagram are editable (white boxes), and your job is to type the correct numbers into them so that the network "works" — meaning a packet of data can travel from one machine to another successfully.
