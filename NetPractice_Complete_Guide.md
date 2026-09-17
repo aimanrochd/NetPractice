@@ -1,5 +1,6 @@
 # NetPractice — The Complete Guide (From Zero to Finished)
 
+
 This guide assumes you know **nothing** about networking. It starts with the pure theory, builds every concept step by step, and ends with a repeatable method for solving all 10 NetPractice levels. Read it top to bottom. Nothing here requires prior knowledge.
 
 ---
