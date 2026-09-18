@@ -413,6 +413,7 @@ For A to talk to B *and get a reply*, routing must work both ways:
 
 In multi-router levels, you often must fill in a route on router R2 pointing back toward R1's side, and vice versa. If only one direction is configured, the packet arrives but the reply can't return, and the level stays "KO."
 
+
 ## 8.5 Reading the logs
 
 At the bottom of the NetPractice page, logs trace each attempt:
