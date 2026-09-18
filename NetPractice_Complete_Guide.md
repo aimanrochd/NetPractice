@@ -429,6 +429,7 @@ At the bottom of the NetPractice page, logs trace each attempt:
 
 # PART 9 — Special and reserved addresses to recognize
 
+
 - **`0.0.0.0`** — "this/any." As a route destination with /0 it means "everything." Not assignable to a host as its own IP.
 - **`127.0.0.1`** (and all of `127.0.0.0/8`) — **loopback**, refers to the device itself. Never used on the wire.
 - **Network address** (host bits all 0) — reserved, not assignable.
