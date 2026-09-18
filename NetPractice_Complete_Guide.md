@@ -392,6 +392,7 @@ A route says: "To reach **this destination network**, send the packet to **this 
 
 ## 8.2 The default route: `0.0.0.0/0`
 
+
 `0.0.0.0/0` is a special destination meaning **"any destination / everything else."** A route with destination `0.0.0.0/0` is the **default route** — the catch-all. It says: "For anything I don't have a more specific route for, send it here."
 
 For a simple host, its routing table is usually just:
